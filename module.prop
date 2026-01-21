@@ -1,0 +1,6 @@
+id=perfmtk
+name=PerfMTK
+version=v2.3
+versionCode=23
+author=@JUANIMAN
+description=Type su -c perfmtk --help in terminal for usage
